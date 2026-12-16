@@ -1,0 +1,16 @@
+{
+    "schema_version": "1.0",
+    "message_id": "MSG-d94a9a09-82e9-4c98-9225-97b8a76087d1",
+    "machine_id": "MOTOR_01",
+    "sequence_number": 1,
+    "timestamp_utc": "2026-12-16T03:42:07.562593+00:00",
+    "message_type": "machine_telemetry",
+    "machine_type": "M",
+    "measurements": {
+        "air_temperature_c": 24.95,
+        "process_temperature_c": 35.45,
+        "rotational_speed_rpm": 1551,
+        "torque_nm": 42.8,
+        "tool_wear_min": 0
+    }
+}
